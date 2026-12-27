@@ -49,4 +49,4 @@ The 4-wire finger springs back about twice as much as the 2-wire one after unloa
 
 ---
 
-Course project, ME 555 Continuum Robotics, Duke University, Fall 2026. Source code and CAD files are not public.
+Course project, ME 555 Continuum Robotics, Duke University, Fall 2026.
